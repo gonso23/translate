@@ -1,0 +1,8 @@
+transformers
+sentencepiece
+torch
+protobuf
+tiktoken
+sacremoses
+pandas
+hf_xet
